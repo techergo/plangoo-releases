@@ -13,7 +13,7 @@
   <img src="assets/letoltes-gomb.png" alt="Letöltés Androidra" width="300">
 </a>
 
-<sub>Legújabb verzió: <b>0.21.0 (béta)</b> · Android · ingyenes</sub>
+<sub>Legújabb verzió: <b>0.22.0 (béta)</b> · Android · ingyenes</sub>
 
 </div>
 
@@ -51,6 +51,10 @@ A PlanGoo most még nincs a Google Playen, ezért innen kell letölteni. Ez pár
 <summary><b>Biztonságos ez az APK?</b></summary>
 <br>
 Igen. Az APK-t a PlanGoo fejlesztője készíti és tölti fel ide. A Google Play Protect a telepítéskor figyelmeztethet, mert nem a Play Áruházból jön. Ez ilyenkor szokásos.
+<br><br>
+<b>Csak innen töltsd le</b>, ebből a tárolóból (<code>techergo/plangoo-releases</code>). Ha valaki máshonnan küld PlanGoo APK-t, azt ne telepítsd.
+<br><br>
+Az app csak a saját, aláírt frissítéseit telepíti: ellenőrzi a fájl méretét és ujjlenyomatát (SHA-256), az Android pedig nem enged rá más által aláírt verziót. Az ujjlenyomat a kiadás oldalán az APK fájl mellett látható.
 </details>
 
 <details>
