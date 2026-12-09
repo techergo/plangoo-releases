@@ -5,7 +5,7 @@
   <img src="assets/plangoo-logo.png" alt="PlanGoo" width="420">
 </picture>
 
-### Programok, helyek és új ismerősök – egy appban, egész Magyarországon.
+### Események, helyek és új ismerősök – egy appban, egész Magyarországon.
 
 <br>
 
@@ -13,7 +13,7 @@
   <img src="assets/letoltes-gomb.png" alt="Letöltés Androidra" width="300">
 </a>
 
-<sub>Legújabb verzió: <b>0.22.0 (béta)</b> · Android · ingyenes</sub>
+<sub>Android · ingyenes</sub>
 
 </div>
 
@@ -23,10 +23,10 @@
 
 A PlanGoo segít megtalálni, mi történik a környékeden, és hogy legyen kivel elmenni.
 
-- 🎉 **Programok a közeledben** – koncertek, kiállítások, sportesemények, közösségi programok.
+- 🎉 **Események a közeledben** – koncertek, kiállítások, sportesemények, közösségi programok.
 - 📍 **Helyek** – kávézók, bárok, kirándulóhelyek térképen, értékelésekkel és nyitvatartással.
-- 🗓️ **Saját programok** – szervezz te is programot pár lépésben, és hívd meg a barátaidat.
-- 💬 **Ismerkedés és beszélgetés** – csatlakozz mások programjaihoz, beszélgess velük egyenként vagy csoportban.
+- 🗓️ **Saját események** – szervezz te is eseményt pár lépésben, és hívd meg a barátaidat.
+- 💬 **Ismerkedés és beszélgetés** – csatlakozz mások eseményeihez, beszélgess velük egyenként vagy csoportban.
 - 🗺️ **Térkép és sötét mód** – minden egy helyen, nappal és este is kényelmesen.
 
 ## Telepítés Androidra
@@ -40,10 +40,7 @@ A PlanGoo most még nincs a Google Playen, ezért innen kell letölteni. Ez pár
 4. Koppints a **Telepítés** gombra, majd nyisd meg a PlanGoo-t. Kész! 🎉
 
 > [!TIP]
-> **A 0.21.0-s verziótól az app magától frissül.** Ha új verzió jön, az app szól („Új frissítés érhető el”), és egy koppintással frissítheted. Nem kell ide visszajönnöd.
-
-> [!NOTE]
-> Ha korábbi (0.21.0 előtti) verzió van a telefonodon, a mostanit **egyszer még kézzel** kell feltelepíteni a fenti lépésekkel. Az adataid megmaradnak.
+> **Az app magától frissül.** Ha új verzió jön, az app szól („Új frissítés érhető el”), és egy koppintással frissítheted. Nem kell ide visszajönnöd.
 
 ## Gyakori kérdések
 
