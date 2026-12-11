@@ -10,6 +10,8 @@
 
 <sub>Ingyenes Android app, mindig a legújabb verzió</sub>
 
+**Weboldal:** [plangoo.techergo.hu](https://plangoo.techergo.hu)
+
 </div>
 
 ---
@@ -78,4 +80,6 @@ A PlanGoo most **béta** állapotban van: már használható, de még csiszoljuk
 <img src="assets/plangoo-icon.png" alt="" width="56">
 <br>
 <sub>PlanGoo, Magyarországon készült</sub>
+<br>
+<sub><a href="https://plangoo.techergo.hu">plangoo.techergo.hu</a> · <a href="https://plangoo.techergo.hu/adatvedelem/">Adatvédelem</a> · <a href="https://plangoo.techergo.hu/aszf/">Felhasználási feltételek</a> · <a href="mailto:appdesk.support@proton.me">appdesk.support@proton.me</a></sub>
 </div>
