@@ -1,19 +1,14 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/plangoo-logo-dark.png">
-  <img src="assets/plangoo-logo.png" alt="PlanGoo" width="420">
-</picture>
+<img src="assets/plangoo-hero.png" alt="PlanGoo – Mi történik ma a környéken, és kivel mész el? Események, helyek és új ismerősök egy appban." width="100%">
 
-### Események, helyek és új ismerősök – egy appban, egész Magyarországon.
-
-<br>
+<br><br>
 
 <a href="https://github.com/techergo/plangoo-releases/releases/latest">
   <img src="assets/letoltes-gomb.png" alt="Letöltés Androidra" width="300">
 </a>
 
-<sub>Android · ingyenes</sub>
+<sub>Ingyenes Android app, mindig a legújabb verzió</sub>
 
 </div>
 
@@ -23,11 +18,13 @@
 
 A PlanGoo segít megtalálni, mi történik a környékeden, és hogy legyen kivel elmenni.
 
-- 🎉 **Események a közeledben** – koncertek, kiállítások, sportesemények, közösségi programok.
-- 📍 **Helyek** – kávézók, bárok, kirándulóhelyek térképen, értékelésekkel és nyitvatartással.
-- 🗓️ **Saját események** – szervezz te is eseményt pár lépésben, és hívd meg a barátaidat.
-- 💬 **Ismerkedés és beszélgetés** – csatlakozz mások eseményeihez, beszélgess velük egyenként vagy csoportban.
-- 🗺️ **Térkép és sötét mód** – minden egy helyen, nappal és este is kényelmesen.
+- **Események a közeledben:** koncertek, kiállítások, sportesemények, közösségi programok.
+- **Helyek:** kávézók, bárok, kirándulóhelyek térképen, értékelésekkel és nyitvatartással.
+- **Saját események:** szervezz te is eseményt pár lépésben, és hívd meg a barátaidat.
+- **Ismerkedés és beszélgetés:** csatlakozz mások eseményeihez, beszélgess velük egyenként vagy csoportban.
+- **A te telefonodra szabva:** sötét mód, kiemelő szín, és a 0.24.0-s verziótól hat app ikon közül választhatsz (*Beállítások → Megjelenés → Alkalmazás ikonja*).
+
+<img src="assets/plangoo-ikonok.png" alt="A hat választható ikon: Kitűző (alap), Klasszikus, Iránytű, Jelölések, Szélrózsa, Indulás" width="100%">
 
 ## Telepítés Androidra
 
@@ -37,7 +34,7 @@ A PlanGoo most még nincs a Google Playen, ezért innen kell letölteni. Ez pár
 2. **Nyisd meg** a letöltött fájlt a telefonon (értesítésekből vagy a *Letöltések* mappából).
 3. Ha a telefon rákérdez, **engedélyezd az ismeretlen forrásból való telepítést** annak az appnak, amivel megnyitottad (pl. Chrome vagy Fájlok):
    *Beállítások → Engedélyezés ebből a forrásból* (a pontos név telefononként kicsit más lehet).
-4. Koppints a **Telepítés** gombra, majd nyisd meg a PlanGoo-t. Kész! 🎉
+4. Koppints a **Telepítés** gombra, majd nyisd meg a PlanGoo-t.
 
 > [!TIP]
 > **Az app magától frissül.** Ha új verzió jön, az app szól („Új frissítés érhető el”), és egy koppintással frissítheted. Nem kell ide visszajönnöd.
@@ -74,11 +71,11 @@ A <a href="https://github.com/techergo/plangoo-releases/releases">Kiadások</a> 
 
 ## Béta
 
-A PlanGoo most **béta** állapotban van: már használható, de még csiszoljuk. Ha hibát találsz, jelezd az appban: <i>Beállítások → Hiba jelentése</i>. Minden visszajelzés sokat segít! 🙏
+A PlanGoo most **béta** állapotban van: már használható, de még csiszoljuk. Ha hibát találsz, jelezd az appban: <i>Beállítások → Hiba jelentése</i>. Minden visszajelzés sokat segít.
 
 <div align="center">
 <br>
 <img src="assets/plangoo-icon.png" alt="" width="56">
 <br>
-<sub>PlanGoo · Készült Magyarországon</sub>
+<sub>PlanGoo, Magyarországon készült</sub>
 </div>
