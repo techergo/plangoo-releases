@@ -24,9 +24,7 @@ A PlanGoo segít megtalálni, mi történik a környékeden, és hogy legyen kiv
 - **Helyek:** kávézók, bárok, kirándulóhelyek térképen, értékelésekkel és nyitvatartással.
 - **Saját események:** szervezz te is eseményt pár lépésben, és hívd meg a barátaidat.
 - **Ismerkedés és beszélgetés:** csatlakozz mások eseményeihez, beszélgess velük egyenként vagy csoportban.
-- **A te telefonodra szabva:** sötét mód, kiemelő szín, és a 0.24.0-s verziótól hat app ikon közül választhatsz (*Beállítások → Megjelenés → Alkalmazás ikonja*).
-
-<img src="assets/plangoo-ikonok.png" alt="A hat választható ikon: Kitűző (alap), Klasszikus, Iránytű, Jelölések, Szélrózsa, Indulás" width="100%">
+- **A te telefonodra szabva:** sötét mód és saját kiemelő szín (*Beállítások → Megjelenés*).
 
 ## Telepítés Androidra
 
